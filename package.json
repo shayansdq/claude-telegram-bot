@@ -1,0 +1,42 @@
+{
+  "name": "claude-telegram-bot",
+  "version": "1.0.0",
+  "description": "A self-hosted Telegram bot powered by the Claude Agent SDK. Chat with Claude by text, voice, photo, and video — it can see images, process media, and send files back.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "telegram",
+    "telegram-bot",
+    "claude",
+    "anthropic",
+    "claude-agent-sdk",
+    "ai",
+    "agent",
+    "chatbot",
+    "elevenlabs",
+    "speech-to-text"
+  ],
+  "author": "Shayan Sadeghi",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "latest",
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/node-telegram-bot-api": "^0.64.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

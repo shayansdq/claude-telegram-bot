@@ -1,0 +1,20 @@
+services:
+  bot:
+    build: .
+    image: claude-telegram-bot
+    container_name: claude-telegram-bot
+    restart: unless-stopped
+    # Secrets come from a .env file next to this compose file (never committed).
+    # Required: TELEGRAM_BOT_TOKEN, TELEGRAM_ALLOWED_CHAT_ID, ELEVENLABS_API_KEY, ANTHROPIC_API_KEY
+    env_file:
+      - .env
+    # Persist incoming/outgoing media across restarts.
+    volumes:
+      - ./media:/app/media
+    # Modest limits suited to a small VPS.
+    mem_limit: 768m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

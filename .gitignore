@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+media/
+dist/
+
+# Private operations notes (server/infra details) — keep local, do not publish
+CLAUDE.md
